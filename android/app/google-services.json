@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "76650709086",
+    "project_id": "clipqou",
+    "storage_bucket": "clipqou.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:76650709086:android:22079f8ae6c2980017b4cf",
+        "android_client_info": {
+          "package_name": "com.kusu.clipqou"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCsnoUs0FEh5IYq19lxwg9IeVtNw9x-_J4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
